@@ -44,9 +44,6 @@ Currently learning:
 + Compiler design
 + Computer architecture
 
-## Upcoming projects
-+ An $SU(2)$ lattice gauge simulator based on Creutz's 1981 paper: "Monte Carlo study of renormalization in lattice gauge theory"
-
 ## Contacts
 
 + [Discord](https://discord.com/users/705462972415213588)
